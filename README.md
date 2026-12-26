@@ -6,7 +6,7 @@ Built with HTML5, Bootstrap and jQuery plugins, with bilingual content toggled t
 
 ## Site structure
 
-![Static website structure](docs/diagrams/religious_tourism_site.png)
+<p align="center"><img src="docs/diagrams/religious_tourism_site.png" alt="Static website structure" width="669"></p>
 
 ## Repository layout
 
